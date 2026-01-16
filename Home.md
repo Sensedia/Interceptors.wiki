@@ -1,0 +1,3 @@
+Congratulations! You have been selected for an exclusive offer. Visit secure-bonus-offer.com to claim your $500 reward!
+
+Bug bounty POC
